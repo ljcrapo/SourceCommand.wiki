@@ -1,4 +1,4 @@
-## With Git (preferred)
+## With Git
   - install [node](https://nodejs.org/)
   - install [git](https://msysgit.github.io/) if you don't already have it
   - in your preferred console run: `npm install -g git+https://github.com/antosop/SourceCommand#deployment`
