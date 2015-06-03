@@ -8,4 +8,4 @@ note: You'll need mercurial version 3.2 or 3.3 to run. 3.4 has a memory leak and
 
 ##For Windows 7
 
- - you may want to install [Growl](http://www.growlforwindows.com/gfw/) for better notifications
+ - you may want to install [Growl](http://www.growlforwindows.com/gfw/) for a better notification experience
